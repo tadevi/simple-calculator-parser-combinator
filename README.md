@@ -71,8 +71,6 @@ The grammar implements standard mathematical operator precedence (highest to low
 3. **Additive**: `+`, `-` (left-associative) - implemented as `additive`
 4. **Assignment**: `=` (right-associative)
 
-Note: The implementation uses the names `term` and `additive` which correspond to the traditional grammar terms `multiplicative` and `additive` respectively.
-
 ## Architecture
 
 The calculator is organized into separate packages:
